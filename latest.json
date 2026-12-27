@@ -1,0 +1,88 @@
+{
+  "run_time_gmt7": "2026-12-27 13:10:58",
+  "timezone": "GMT+7",
+  "schema_version": "2.0",
+  "last_trade_date_web_probe": "2026-12-25",
+  "data_date": "2026-12-25",
+  "upto_bundle": {
+    "found_date": "2026-12-25",
+    "kind": "upto",
+    "solieu_url": "https://cafefnew.mediacdn.vn/data/ami_data/20261225/CafeF.SolieuGD.Upto25122026.zip",
+    "index_url": "https://cafefnew.mediacdn.vn/data/ami_data/20261225/CafeF.Index.Upto25122026.zip"
+  },
+  "daily_pair": {
+    "date": "2026-12-25",
+    "solieu_url": "https://cafefnew.mediacdn.vn/data/ami_data/20261225/CafeF.SolieuGD.25122026.zip",
+    "index_url": "https://cafefnew.mediacdn.vn/data/ami_data/20261225/CafeF.Index.25122026.zip",
+    "markets_present": [
+      "HSX",
+      "UPCOM",
+      "INDEX"
+    ]
+  },
+  "hnx_history": {
+    "last_scheduled_trade": "2026-12-23",
+    "last_data_date": "2026-12-23",
+    "archive_source": null,
+    "status": "historical_only"
+  },
+  "daily_patch_dates": [
+    "2026-12-25"
+  ],
+  "patch_report": {
+    "HSX": {
+      "max_before": "2026-12-25",
+      "max_after": "2026-12-25",
+      "target_date": "2026-12-25",
+      "had_target_after": true,
+      "inserted_lines": 0,
+      "rows_before": 1531274,
+      "rows_after": 1531274,
+      "rows_without_ticker_preserved": 0,
+      "status": "current"
+    },
+    "HNX": {
+      "max_before": "2026-12-23",
+      "max_after": "2026-12-23",
+      "target_date": "2026-12-25",
+      "had_target_after": false,
+      "inserted_lines": 0,
+      "rows_before": 834042,
+      "rows_after": 834042,
+      "rows_without_ticker_preserved": 0,
+      "status": "historical_only"
+    },
+    "UPCOM": {
+      "max_before": "2026-12-25",
+      "max_after": "2026-12-25",
+      "target_date": "2026-12-25",
+      "had_target_after": true,
+      "inserted_lines": 0,
+      "rows_before": 1049595,
+      "rows_after": 1049595,
+      "rows_without_ticker_preserved": 1198,
+      "status": "current"
+    },
+    "INDEX": {
+      "max_before": "2026-12-25",
+      "max_after": "2026-12-25",
+      "target_date": "2026-12-25",
+      "had_target_after": true,
+      "inserted_lines": 0,
+      "rows_before": 11622,
+      "rows_after": 11622,
+      "rows_without_ticker_preserved": 0,
+      "status": "current"
+    }
+  },
+  "outputs": {
+    "pages_csv": [
+      "CafeF.HSX.csv",
+      "CafeF.HNX.csv",
+      "CafeF.UPCOM.csv",
+      "CafeF.INDEX.csv",
+      "latest.json"
+    ],
+    "zip": "cafef.zip"
+  }
+}
